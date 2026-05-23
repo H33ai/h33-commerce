@@ -1,0 +1,41 @@
+{
+  "name": "@h33/commerce",
+  "version": "0.1.0",
+  "description": "H33 Private Commerce SDK — proof-of-payment without identity disclosure. Three API calls. Ten minutes.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "license": "MIT",
+  "author": "H33.ai, Inc. <support@h33.ai>",
+  "homepage": "https://h33.ai/use-cases/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/H33ai-postquantum/h33-commerce"
+  },
+  "keywords": [
+    "h33",
+    "commerce",
+    "privacy",
+    "zero-knowledge",
+    "payments",
+    "invoice",
+    "post-quantum",
+    "attestation",
+    "STARK",
+    "proof-of-payment"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node test/quickstart.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.4"
+  },
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
